@@ -1,0 +1,16 @@
+.*
+!.gitignore
+!.env.example
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.mysql-test-data*/
+*.py[cod]
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx

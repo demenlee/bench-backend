@@ -1,0 +1,1 @@
+"""BankBench backend application."""
