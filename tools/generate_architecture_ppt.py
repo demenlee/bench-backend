@@ -446,7 +446,7 @@ def build_presentation():
     # 5. 现状技术架构
     slide = prs.slides.add_slide(blank)
     set_background(slide)
-    add_header(slide, "1.2 现状技术架构", "Python 3.12 技术栈已完成三数据库可运行验证", "现状")
+    add_header(slide, "1.2 现状技术架构", "Python 3.10 技术栈已完成三数据库可运行验证", "现状")
     layers = [
         ("接口层", ["FastAPI", "OpenAPI / Swagger", "Pydantic 2"], BLUE, LIGHT_BLUE),
         ("业务层", ["Service", "领域校验", "统一异常"], GREEN, LIGHT_GREEN),
@@ -539,7 +539,7 @@ def build_presentation():
     add_header(slide, "2.2 目标技术架构｜关键图 2", "技术栈保持稳定，新增能力通过标准组件与 Provider 接入", "目标")
     tech_rows = [
         ("接入", ["Nginx / API Gateway", "TLS", "WAF", "限流"], NAVY, LIGHT_GRAY),
-        ("Web", ["Python 3.12", "FastAPI", "Uvicorn", "Pydantic 2"], BLUE, LIGHT_BLUE),
+        ("Web", ["Python 3.10", "FastAPI", "Uvicorn", "Pydantic 2"], BLUE, LIGHT_BLUE),
         ("应用", ["Service", "Repository Protocol", "Auth Provider", "Cache Provider"], GREEN, LIGHT_GREEN),
         ("数据", ["SQLAlchemy 2.0", "Alembic", "连接池", "方言适配器"], CYAN, LIGHT_CYAN),
         ("存储", ["PostgreSQL（推荐）", "MySQL（备选）", "Redis（可选）", "对象存储/备份"], ORANGE, LIGHT_ORANGE),

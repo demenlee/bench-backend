@@ -1,11 +1,11 @@
 # BankBench Backend
 
-银行 AI 测评中心榜单后端，使用 Python 3.12、FastAPI 和 SQLAlchemy。
+银行 AI 测评中心榜单后端，使用 Python 3.10、FastAPI 和 SQLAlchemy。
 
 ## 本地启动
 
 ```powershell
-python -m uv venv --python 3.12 .venv
+python -m uv venv --python 3.10 .venv
 python -m uv pip install --python .venv\Scripts\python.exe -e ".[dev]"
 Copy-Item .env.example .env
 .venv\Scripts\bankbench.exe init-db

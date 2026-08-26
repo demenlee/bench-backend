@@ -3,7 +3,7 @@
 ## 1. 环境要求
 
 - MySQL 8.0.16 或更高版本，推荐 MySQL 8.0.29+。
-- Python 3.12。
+- Python 3.10。
 - 数据库字符集使用 `utf8mb4`。
 - 数据库排序规则使用 `utf8mb4_0900_ai_ci`。
 - 数据库和应用服务器时间统一使用 UTC。
@@ -13,7 +13,7 @@
 ## 2. 安装项目及 MySQL 驱动
 
 ```powershell
-python -m uv venv --python 3.12 .venv
+python -m uv venv --python 3.10 .venv
 python -m uv pip install --python .venv\Scripts\python.exe -e ".[mysql]"
 ```
 

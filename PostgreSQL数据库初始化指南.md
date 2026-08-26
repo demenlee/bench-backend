@@ -3,7 +3,7 @@
 ## 1. 环境要求
 
 - PostgreSQL 14 或更高版本，已验证 PostgreSQL 17.11。
-- Python 3.12。
+- Python 3.10。
 - 数据库编码使用 UTF-8。
 - 数据库、连接会话和应用服务器统一使用 UTC。
 - 默认使用 `public` Schema。
@@ -13,7 +13,7 @@
 ## 2. 安装项目及 PostgreSQL 驱动
 
 ```powershell
-python -m uv venv --python 3.12 .venv
+python -m uv venv --python 3.10 .venv
 python -m uv pip install --python .venv\Scripts\python.exe -e ".[postgresql]"
 ```
 

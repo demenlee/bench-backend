@@ -6,7 +6,7 @@ build-backend = "hatchling.build"
 name = "bankbench-backend"
 version = "0.1.0"
 description = "银行 AI 测评中心榜单后端"
-requires-python = ">=3.12,<3.13"
+requires-python = ">=3.10,<3.11"
 dependencies = [
     "fastapi",
     "pydantic-settings",
@@ -29,13 +29,13 @@ packages = ["app"]
 testpaths = ["tests"]
 
 [tool.ruff]
-target-version = "py312"
+target-version = "py310"
 line-length = 100
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
 
 [tool.mypy]
-python_version = "3.12"
+python_version = "3.10"
 strict = true
 plugins = ["pydantic.mypy"]

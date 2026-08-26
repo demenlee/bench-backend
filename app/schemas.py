@@ -1,17 +1,19 @@
 from datetime import datetime
 from decimal import Decimal
+from typing import Generic, TypeVar
 
 from pydantic import BaseModel, ConfigDict, Field, HttpUrl
 
 Ratio = Decimal
 NonNegative = Decimal
+T = TypeVar("T")
 
 
 class StrictModel(BaseModel):
     model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
 
 
-class Batch[T](StrictModel):
+class Batch(StrictModel, Generic[T]):
     items: list[T] = Field(min_length=1, max_length=500)
 
 

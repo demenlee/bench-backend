@@ -1,5 +1,5 @@
 import re
-from datetime import UTC, datetime
+from datetime import datetime, timezone
 from decimal import Decimal
 from typing import Any, cast
 from uuid import uuid4
@@ -36,7 +36,7 @@ def normalize_value(value: Any) -> Any:
         return float(value)
     if isinstance(value, datetime):
         if value.tzinfo is None:
-            value = value.replace(tzinfo=UTC)
+            value = value.replace(tzinfo=timezone.utc)
         return value.isoformat()
     return value
 
@@ -368,7 +368,9 @@ class AdminService:
             if key != "active_model_name"
         }
         self.session.execute(
-            update(table).where(table.c.id == record_id).values(deleted_at=datetime.now(UTC))
+            update(table)
+            .where(table.c.id == record_id)
+            .values(deleted_at=datetime.now(timezone.utc))
         )
         self._audit("DELETE", resource_type, resource_key or str(record_id), 1, snapshot)
         self.session.commit()

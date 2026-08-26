@@ -3,7 +3,7 @@
 import argparse
 import os
 import sys
-from datetime import UTC, datetime
+from datetime import datetime, timezone
 from typing import Any, cast
 from uuid import uuid4
 
@@ -22,7 +22,7 @@ class ApiVerifier:
             trust_env=False,
         )
         self.admin_headers = {"Authorization": f"Bearer {admin_token}"}
-        self.run_id = datetime.now(UTC).strftime("%Y%m%d%H%M%S") + uuid4().hex[:6]
+        self.run_id = datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S") + uuid4().hex[:6]
         self.names = {
             "dataset": f"示例数据集-{self.run_id}",
             "metric": f"示例准确率-{self.run_id}",
